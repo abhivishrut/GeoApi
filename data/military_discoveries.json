@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bourtange",
+    "name": "Fort Bourtange",
+    "category": "star_fortifications",
+    "subcategory": "star_fortifications",
+    "latitude": 53.0066,
+    "longitude": 7.192,
+    "city": "Bourtange",
+    "state": "Groningen",
+    "country": "Netherlands",
+    "continent": "Europe",
+    "discovery_type": "Satellite",
+    "discovery_description": "A historic fort has sharply angled star-shaped earthworks.",
+    "visual_interesting_factor": "Look for the pointed bastions and surrounding moat.",
+    "local_theory": null,
+    "scientific_explanation": "The geometric outline follows deliberate historic fortification design.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=53.0066%2C7.192",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=53.0066%2C7.192&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@53.0066,7.192,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.itechguides.com/41-weird-places-to-find-in-google-earth-with-coordinates/"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  },
+  {
+    "id": "neuf",
+    "name": "Neuf-Brisach",
+    "category": "star_fortifications",
+    "subcategory": "star_fortifications",
+    "latitude": 48.0174,
+    "longitude": 7.5275,
+    "city": "Neuf-Brisach",
+    "state": "Haut-Rhin",
+    "country": "France",
+    "continent": "Europe",
+    "discovery_type": "Satellite",
+    "discovery_description": "A planned town is enclosed by an angular network of bastions.",
+    "visual_interesting_factor": "Zoom out to see the regular outer perimeter around the street grid.",
+    "local_theory": null,
+    "scientific_explanation": "The pattern comes from the town's historic defensive layout.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=48.0174%2C7.5275",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=48.0174%2C7.5275&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@48.0174,7.5275,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.itechguides.com/41-weird-places-to-find-in-google-earth-with-coordinates/"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  }
+]

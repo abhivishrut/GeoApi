@@ -1,0 +1,346 @@
+[
+  {
+    "id": "blood_falls",
+    "name": "Blood Falls",
+    "category": "red_ice_staining",
+    "subcategory": "red_ice_staining",
+    "latitude": -77.7217,
+    "longitude": 162.2668,
+    "city": null,
+    "state": null,
+    "country": null,
+    "continent": "Antarctica",
+    "discovery_type": "Satellite",
+    "discovery_description": "Red staining appears where brine emerges from the glacier.",
+    "visual_interesting_factor": "Look for a small reddish patch at the glacier terminus; resolution may limit visibility.",
+    "local_theory": null,
+    "scientific_explanation": "Iron in the brine oxidizes on exposure near the surface.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-77.7217%2C162.2668",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=-77.7217%2C162.2668&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@-77.7217,162.2668,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.itechguides.com/41-weird-places-to-find-in-google-earth-with-coordinates/"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  },
+  {
+    "id": "blue_hole",
+    "name": "Great Blue Hole",
+    "category": "marine_sinkholes",
+    "subcategory": "marine_sinkholes",
+    "latitude": 17.3156,
+    "longitude": -87.5346,
+    "city": "Lighthouse Reef",
+    "state": "Belize District",
+    "country": "Belize",
+    "continent": "North America",
+    "discovery_type": "Satellite",
+    "discovery_description": "A dark circular opening contrasts with the shallow reef.",
+    "visual_interesting_factor": "Look for the dark blue circle inside the lighter reef.",
+    "local_theory": null,
+    "scientific_explanation": "The feature is a submerged karst sinkhole.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.3156%2C-87.5346",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=17.3156%2C-87.5346&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@17.3156,-87.5346,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [
+      "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/37000/37741/greatbluehole_ali_2009083.jpg?w=720&h=480&fit=clip"
+    ],
+    "image_sources": [
+      {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/37000/37741/greatbluehole_ali_2009083.jpg?w=720&h=480&fit=clip",
+        "source_page": "https://science.nasa.gov/earth/earth-observatory/great-blue-hole-belize-37741/",
+        "credit": "NASA Earth Observatory / EO-1 ALI",
+        "rights": "NASA usage guidelines; check third-party credits",
+        "access_checked": "2026-12-21"
+      }
+    ],
+    "verification_sources": [
+      "https://www.itechguides.com/41-weird-places-to-find-in-google-earth-with-coordinates/"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  },
+  {
+    "id": "fly",
+    "name": "Fly Geyser",
+    "category": "geothermal_mounds",
+    "subcategory": "geothermal_mounds",
+    "latitude": 40.8597,
+    "longitude": -119.3317,
+    "city": "Gerlach",
+    "state": "Nevada",
+    "country": "United States",
+    "continent": "North America",
+    "discovery_type": "Satellite",
+    "discovery_description": "A colorful mineral mound and nearby pools stand out in the desert.",
+    "visual_interesting_factor": "Look for the small terraced mound and adjacent ponds; overhead detail may be limited.",
+    "local_theory": null,
+    "scientific_explanation": "Geothermal water and mineral deposition formed the mound after drilling disturbed the area.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=40.8597%2C-119.3317",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=40.8597%2C-119.3317&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@40.8597,-119.3317,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.itechguides.com/41-weird-places-to-find-in-google-earth-with-coordinates/"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  },
+  {
+    "id": "galesnjak",
+    "name": "Galešnjak",
+    "category": "heart_shaped_islands",
+    "subcategory": "heart_shaped_islands",
+    "latitude": 43.9786,
+    "longitude": 15.3833,
+    "city": "Turānj",
+    "state": "Zadar County",
+    "country": "Croatia",
+    "continent": "Europe",
+    "discovery_type": "Satellite",
+    "discovery_description": "The island outline resembles a heart when seen from above.",
+    "visual_interesting_factor": "Look for the two rounded lobes and narrowing tip.",
+    "local_theory": null,
+    "scientific_explanation": "The outline is a natural island shape.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=43.9786%2C15.3833",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=43.9786%2C15.3833&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@43.9786,15.3833,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.itechguides.com/41-weird-places-to-find-in-google-earth-with-coordinates/"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  },
+  {
+    "id": "guardian",
+    "name": "Badlands Guardian",
+    "category": "face_like_terrain",
+    "subcategory": "face_like_terrain",
+    "latitude": 50.0101,
+    "longitude": -110.1131,
+    "city": "Medicine Hat",
+    "state": "Alberta",
+    "country": "Canada",
+    "continent": "North America",
+    "discovery_type": "Satellite",
+    "discovery_description": "Eroded channels resemble a human profile from above.",
+    "visual_interesting_factor": "Look for the forehead, nose and chin outlined by drainage channels.",
+    "local_theory": null,
+    "scientific_explanation": "The face is a resemblance in natural erosion; nearby infrastructure can suggest a headset.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.0101%2C-110.1131",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=50.0101%2C-110.1131&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@50.0101,-110.1131,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.iflscience.com/satellite-image-shows-a-human-head-peering-out-of-the-landscape-in-canada-79451"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  },
+  {
+    "id": "hillier",
+    "name": "Lake Hillier",
+    "category": "pink_lakes",
+    "subcategory": "pink_lakes",
+    "latitude": -34.095,
+    "longitude": 123.2033,
+    "city": "Middle Island",
+    "state": "Western Australia",
+    "country": "Australia",
+    "continent": "Oceania",
+    "discovery_type": "Satellite",
+    "discovery_description": "A lake can appear pink beside the ocean and surrounding vegetation.",
+    "visual_interesting_factor": "Compare the lake color with the nearby sea; color varies with conditions.",
+    "local_theory": null,
+    "scientific_explanation": "Salt-loving microorganisms and pigments contribute to pink coloration.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=-34.095%2C123.2033",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=-34.095%2C123.2033&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@-34.095,123.2033,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.itechguides.com/41-weird-places-to-find-in-google-earth-with-coordinates/"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  },
+  {
+    "id": "racetrack",
+    "name": "Racetrack Playa",
+    "category": "stone_trails",
+    "subcategory": "stone_trails",
+    "latitude": 36.6814,
+    "longitude": -117.5626,
+    "city": "Death Valley",
+    "state": "California",
+    "country": "United States",
+    "continent": "North America",
+    "discovery_type": "Satellite",
+    "discovery_description": "Moving stones leave long tracks across the dry lake bed.",
+    "visual_interesting_factor": "At high resolution look for thin trails behind individual stones.",
+    "local_theory": null,
+    "scientific_explanation": "Observed movement involves thin floating ice sheets driven by wind over shallow water.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=36.6814%2C-117.5626",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=36.6814%2C-117.5626&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@36.6814,-117.5626,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.itechguides.com/41-weird-places-to-find-in-google-earth-with-coordinates/"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  },
+  {
+    "id": "richat",
+    "name": "Richat Structure",
+    "category": "concentric_ridges",
+    "subcategory": "concentric_ridges",
+    "latitude": 21.1242,
+    "longitude": -11.3956,
+    "city": "Ouadane",
+    "state": "Adrar",
+    "country": "Mauritania",
+    "continent": "Africa",
+    "discovery_type": "Satellite",
+    "discovery_description": "Concentric ridges form a broad circular pattern in the Sahara.",
+    "visual_interesting_factor": "Look for nested rings of exposed rock.",
+    "local_theory": null,
+    "scientific_explanation": "An eroded geological dome exposes layers in roughly circular bands.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.1242%2C-11.3956",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=21.1242%2C-11.3956&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@21.1242,-11.3956,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [
+      "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia04/pia04962/PIA04962.jpg"
+    ],
+    "image_sources": [
+      {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia04/pia04962/PIA04962.jpg",
+        "source_page": "https://science.nasa.gov/photojournal/richat-structure-mauritania-anaglyph-landsat-image-over-srtm-elevation/",
+        "credit": "NASA/JPL/NIMA",
+        "rights": "NASA usage guidelines; check third-party credits",
+        "access_checked": "2026-12-21"
+      }
+    ],
+    "verification_sources": [
+      "https://www.usgs.gov/news/featured-story/landsat-sees-eye-sahara"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  },
+  {
+    "id": "spotted",
+    "name": "Spotted Lake",
+    "category": "mineral_pools",
+    "subcategory": "mineral_pools",
+    "latitude": 49.0784,
+    "longitude": -119.5708,
+    "city": "Osoyoos",
+    "state": "British Columbia",
+    "country": "Canada",
+    "continent": "North America",
+    "discovery_type": "Satellite",
+    "discovery_description": "Seasonal evaporation divides the lake into contrasting rounded pools.",
+    "visual_interesting_factor": "Look for the spots during the dry season.",
+    "local_theory": null,
+    "scientific_explanation": "Mineral-rich water and seasonal evaporation produce the changing patterns.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.0784%2C-119.5708",
+    "satellite_view_url": "https://www.google.com/maps/@?api=1&map_action=map&center=49.0784%2C-119.5708&zoom=16&basemap=satellite",
+    "street_view_url": null,
+    "google_earth_url": "https://earth.google.com/web/@49.0784,-119.5708,0a,1500d,35y,0h,0t,0r",
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.itechguides.com/41-weird-places-to-find-in-google-earth-with-coordinates/"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "not_checked",
+      "checked_on": null,
+      "note": "Feature documented by source; current Google imagery not inspected."
+    }
+  }
+]

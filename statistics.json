@@ -1,0 +1,37 @@
+{
+  "total_locations": 34,
+  "total_categories": 29,
+  "total_verified_locations": 0,
+  "country_distribution": {
+    "Argentina": 1,
+    "Australia": 3,
+    "Belize": 1,
+    "Canada": 2,
+    "Chile": 2,
+    "Croatia": 1,
+    "Egypt": 1,
+    "France": 1,
+    "Japan": 2,
+    "Mauritania": 1,
+    "Namibia": 1,
+    "Netherlands": 1,
+    "Peru": 2,
+    "Russia": 1,
+    "Turkmenistan": 1,
+    "Ukraine": 1,
+    "United Arab Emirates": 2,
+    "United Kingdom": 3,
+    "United States": 6
+  },
+  "locations_without_country": 1,
+  "satellite_only_discoveries": 33,
+  "street_view_discoveries": 1,
+  "both_discoveries": 0,
+  "locations_with_photographs": 3,
+  "locations_requiring_further_verification": 34,
+  "limitations": [
+    "Discovery types describe documented viewing modes, not current Google coverage.",
+    "All coordinate pins are approximate. Google imagery and panoramas require further review.",
+    "The 500-location and 100-category targets remain unmet."
+  ]
+}

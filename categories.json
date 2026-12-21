@@ -1,0 +1,147 @@
+[
+  {
+    "id": "abandoned_fairgrounds",
+    "name": "Abandoned Fairgrounds",
+    "location_count": 1
+  },
+  {
+    "id": "animal_geoglyphs",
+    "name": "Animal Geoglyphs",
+    "location_count": 1
+  },
+  {
+    "id": "bird_geoglyphs",
+    "name": "Bird Geoglyphs",
+    "location_count": 1
+  },
+  {
+    "id": "concentric_ridges",
+    "name": "Concentric Ridges",
+    "location_count": 1
+  },
+  {
+    "id": "dense_island_ruins",
+    "name": "Dense Island Ruins",
+    "location_count": 1
+  },
+  {
+    "id": "desert_wrecks",
+    "name": "Desert Wrecks",
+    "location_count": 1
+  },
+  {
+    "id": "excavated_land_art",
+    "name": "Excavated Land Art",
+    "location_count": 1
+  },
+  {
+    "id": "face_like_terrain",
+    "name": "Face Like Terrain",
+    "location_count": 1
+  },
+  {
+    "id": "geothermal_mounds",
+    "name": "Geothermal Mounds",
+    "location_count": 1
+  },
+  {
+    "id": "heart_shaped_islands",
+    "name": "Heart Shaped Islands",
+    "location_count": 1
+  },
+  {
+    "id": "hillside_figures",
+    "name": "Hillside Figures",
+    "location_count": 2
+  },
+  {
+    "id": "hillside_logos",
+    "name": "Hillside Logos",
+    "location_count": 1
+  },
+  {
+    "id": "horse_hill_figures",
+    "name": "Horse Hill Figures",
+    "location_count": 1
+  },
+  {
+    "id": "human_geoglyphs",
+    "name": "Human Geoglyphs",
+    "location_count": 2
+  },
+  {
+    "id": "industrial_craters",
+    "name": "Industrial Craters",
+    "location_count": 1
+  },
+  {
+    "id": "map_shaped_islands",
+    "name": "Map Shaped Islands",
+    "location_count": 1
+  },
+  {
+    "id": "marine_sinkholes",
+    "name": "Marine Sinkholes",
+    "location_count": 1
+  },
+  {
+    "id": "mineral_pools",
+    "name": "Mineral Pools",
+    "location_count": 1
+  },
+  {
+    "id": "palm_shaped_islands",
+    "name": "Palm Shaped Islands",
+    "location_count": 1
+  },
+  {
+    "id": "pink_lakes",
+    "name": "Pink Lakes",
+    "location_count": 1
+  },
+  {
+    "id": "red_ice_staining",
+    "name": "Red Ice Staining",
+    "location_count": 1
+  },
+  {
+    "id": "spiral_land_art",
+    "name": "Spiral Land Art",
+    "location_count": 2
+  },
+  {
+    "id": "staged_street_scenes",
+    "name": "Staged Street Scenes",
+    "location_count": 1
+  },
+  {
+    "id": "star_fortifications",
+    "name": "Star Fortifications",
+    "location_count": 2
+  },
+  {
+    "id": "stone_trails",
+    "name": "Stone Trails",
+    "location_count": 1
+  },
+  {
+    "id": "temporary_crop_art",
+    "name": "Temporary Crop Art",
+    "location_count": 1
+  },
+  {
+    "id": "terraced_pits",
+    "name": "Terraced Pits",
+    "location_count": 2
+  },
+  {
+    "id": "tree_silhouettes",
+    "name": "Tree Silhouettes",
+    "location_count": 1
+  },
+  {
+    "id": "vegetated_wrecks",
+    "name": "Vegetated Wrecks",
+    "location_count": 1
+  }
+]

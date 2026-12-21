@@ -1,0 +1,17 @@
+{
+  "name": "GeoAPI – Visual Geographical Discoveries",
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-21",
+  "files": [
+    "locations.json",
+    "categories.json",
+    "statistics.json"
+  ],
+  "endpoints": [
+    "/locations",
+    "/locations/{id}",
+    "/locations/random",
+    "/categories",
+    "/statistics"
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "pigeons",
+    "name": "Pigeon People of Musashino",
+    "category": "staged_street_scenes",
+    "subcategory": "staged_street_scenes",
+    "latitude": 35.7040744,
+    "longitude": 139.5577317,
+    "city": "Musashino",
+    "state": "Tokyo",
+    "country": "Japan",
+    "continent": "Asia",
+    "discovery_type": "Street View",
+    "discovery_description": "A 2013 Street View scene showed people wearing large pigeon masks along the canal.",
+    "visual_interesting_factor": "Look for a historical panorama showing the masked group on the walkway.",
+    "local_theory": null,
+    "scientific_explanation": "The scene was staged by writers who knew the Street View team was coming. Current imagery may differ.",
+    "mystery_status": "Explained",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=35.7040744%2C139.5577317",
+    "satellite_view_url": null,
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.7040744%2C139.5577317",
+    "google_earth_url": null,
+    "image_urls": [],
+    "image_sources": [],
+    "verification_sources": [
+      "https://www.itmedia.co.jp/news/article/1306/24/1130624100/",
+      "https://as.com/diarioas/2020/10/24/actualidad/1603554765_790121.html",
+      "https://timesofindia.indiatimes.com/etimes/trending/who-are-the-pigeon-people-of-japan-caught-on-google-maps-camera/articleshow/120641436.cms"
+    ],
+    "coordinates_accuracy": "Approximate",
+    "verification_status": "Partially Verified",
+    "last_verified": "2026-12-21",
+    "imagery_review": {
+      "google_satellite": "not_checked",
+      "street_view": "viewpoint_opened_no_visible_panorama",
+      "checked_on": "2026-12-21",
+      "note": "The viewpoint opened without a visible panorama. Historical scene availability is unconfirmed."
+    }
+  }
+]
